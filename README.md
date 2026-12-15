@@ -5,8 +5,8 @@ Electrical Engineering graduate (Australia exchange) · 4 years in power-plant g
 
 ### Shipped Products & Engineering
 
-- **[Kipp](https://apps.apple.com/app/id6843653605)** ([Website](https://kipp.marinemystique.com)) — **Cross-Platform Multimodal Browser Agent (Live on Apple App Store · Free Credits Included)**  
-  Automates multi-step mobile web forms, arrival declarations, and bookings. Engineered a visible-DOM-first execution engine (penetrating Shadow DOM and same-origin iframes) with on-demand vision fallback, batched missing-field prompts, local data isolation, and mandatory pre-submit human confirmation. Shipped globally on iOS with 4 IAP tiers; Google Play review submitted; Stripe (USD) & WeChat Pay integrated.
+- **[Kipp](https://apps.apple.com/app/id6843653605)** ([Website](https://kipp.marinemystique.com)) — **Cross-Platform Multimodal Browser Agent (Live on Apple App Store & Google Play · Free Credits Included)**  
+  Automates multi-step mobile web forms, arrival declarations, and bookings. Engineered a visible-DOM-first execution engine (penetrating Shadow DOM and same-origin iframes) with on-demand vision fallback, batched missing-field prompts, local data isolation, and mandatory pre-submit human confirmation. Shipped globally on both [Apple App Store](https://apps.apple.com/app/id6843653605) and [Google Play](https://play.google.com/store/apps/details?id=app.superbrowser.vision) with 4 IAP tiers; Stripe (USD) & WeChat Pay integrated.
 - **[Hive](https://github.com/Munable/hive)** — **Industrial Work-Order Search & Draft-Assist Workbench (MIT Open Source)**  
   Sanitized release of an internal tool built across 90,000+ historical power-plant work orders. Combines deterministic SQL (zero LLM math hallucination), ticket-level source citations, and a draft-only browser extension with strict human confirmation boundaries.
 - **[Be Your Eye](https://github.com/Munable/be-your-eye)** ([Website](https://beyoureye.com)) — **On-Device Android Visual Monitoring App (Kotlin / Jetpack Compose)**  
